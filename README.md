@@ -1,4 +1,4 @@
-# ⇅ Transferir
+# ⇅ EvolutionT
 
 Página simples (HTML + JavaScript, sem instalar nada) para passar **arquivos** (Excel, ZIP, PDF...) e **textos**
 de um computador para outro usando o Supabase. Roda direto no **GitHub Pages**.
@@ -15,7 +15,7 @@ de um computador para outro usando o Supabase. Roda direto no **GitHub Pages**.
 
 ### 1. Supabase
 1. No projeto do Supabase, abra **SQL Editor → New query**, cole todo o conteúdo de
-   [`supabase/setup.sql`](supabase/setup.sql) e clique em **Run**.
+   [`setup.sql`](setup.sql) e clique em **Run**.
 2. Crie o seu usuário: **Authentication → Users → Add user → Create new user**
    (coloque e-mail e senha e marque **Auto Confirm User**).
 3. (Recomendado) Em **Authentication → Sign In / Providers → Email**, desligue **Allow new users to sign up**,
@@ -23,7 +23,7 @@ de um computador para outro usando o Supabase. Roda direto no **GitHub Pages**.
 
 ### 2. Chaves
 Em **Project Settings → API**, copie a **Project URL** e a chave **anon / publishable** e cole em
-[`js/config.js`](js/config.js).
+[`config.js`](config.js).
 
 > A chave **anon** pode ficar pública no GitHub: quem protege os dados é o login + as regras do `setup.sql`.
 > **Nunca** coloque a chave `service_role` / `secret`.
@@ -48,9 +48,9 @@ e abra `http://localhost:8080`.
 
 ## Estrutura
 ```
-index.html          página
-css/estilo.css      visual (claro/escuro automático)
-js/config.js        URL e chave anon do Supabase
-js/app.js           lógica (envio, download, cópia, tempo real, limpeza)
-supabase/setup.sql  tabela, bucket e regras de acesso
+index.html   página
+estilo.css   visual (claro/escuro automático)
+config.js    URL e chave anon do Supabase
+app.js       lógica (envio, download, cópia, tempo real, limpeza)
+setup.sql    tabela, bucket e regras de acesso
 ```
